@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools", "wheel", "Cython", "picobuild", "picoid"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cymq"
+version = "0.1.0"
+description = "Cython ZMQ bindings"
+requires-python = ">=3.13"
+dependencies = [
+    "picoid",
+    "picobuild",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
